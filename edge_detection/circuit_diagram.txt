@@ -1,0 +1,63 @@
+===========================
+     EDGE DETECTION BOT
+===========================
+
+COMPONENTS:
+- Arduino Uno
+- L298N Motor Driver
+- 2 IR Sensors (Digital)
+- 2 DC Motors
+- Power Supply (for Motors)
+- Jumper Wires
+
+---------------------------
+       IR SENSOR LEFT
+---------------------------
+VCC   →  5V (Arduino)
+GND   →  GND (Arduino)
+OUT   →  D2 (Arduino)
+
+---------------------------
+      IR SENSOR RIGHT
+---------------------------
+VCC   →  5V (Arduino)
+GND   →  GND (Arduino)
+OUT   →  D3 (Arduino)
+
+---------------------------
+     L298N MOTOR DRIVER
+---------------------------
+ENA   →  D9 (Arduino)
+IN1   →  D4 (Arduino)
+IN2   →  D5 (Arduino)
+
+IN3   →  D6 (Arduino)
+IN4   →  D7 (Arduino)
+ENB   →  D10 (Arduino)
+
+VCC (12V) → External Battery +
+GND       → GND (Arduino + Battery)
+5V        → Not connected (or Arduino 5V if jumper used)
+
+Motor A:
+  M1+ → Left Motor +
+  M1- → Left Motor -
+
+Motor B:
+  M2+ → Right Motor +
+  M2- → Right Motor -
+
+---------------------------
+       ARDUINO UNO
+---------------------------
+D2  ←  IR Left OUT
+D3  ←  IR Right OUT
+D4  →  L298N IN1
+D5  →  L298N IN2
+D6  →  L298N IN3
+D7  →  L298N IN4
+D9  →  L298N ENA (PWM)
+D10 →  L298N ENB (PWM)
+5V  →  IR Sensors VCC
+GND →  IR Sensors GND + L298N GND
+
